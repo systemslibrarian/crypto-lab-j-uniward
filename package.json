@@ -17,13 +17,13 @@
   },
   "dependencies": {
     "jpeg-js": "^0.4.4",
-    "js-sha3": "^0.14.0"
+    "js-sha3": "^0.16.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.65.1",
     "@types/jpeg-js": "^0.3.7",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   }
 }
