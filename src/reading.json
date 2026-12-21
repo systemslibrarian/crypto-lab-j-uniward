@@ -1,0 +1,18 @@
+[
+  {
+    "label": "UNIWARD distortion function",
+    "citation": "Vojtěch Holub, Jessica Fridrich, Tomáš Denemark. Universal distortion function for steganography in an arbitrary domain. EURASIP Journal on Information Security, 2014, article 1.",
+    "doi": "10.1186/1687-417X-2014-1",
+    "catalogId": "CL18596",
+    "checkedUtc": "2026-12-21",
+    "note": "The 2014 journal article defining the cost function named by this lab; it is distinct from the earlier conference version."
+  },
+  {
+    "label": "Syndrome-trellis embedding",
+    "citation": "T. Filler, J. Judas, J. Fridrich. Minimizing Additive Distortion in Steganography Using Syndrome-Trellis Codes. IEEE Transactions on Information Forensics and Security, 2011, pp. 920-935.",
+    "doi": "10.1109/TIFS.2011.2134094",
+    "catalogId": "CL19736",
+    "checkedUtc": "2026-12-21",
+    "note": "Reference for the syndrome-trellis embedding construction named in the documented pipeline."
+  }
+]

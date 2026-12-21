@@ -1,0 +1,47 @@
+{
+  "checkedUtc": "2026-12-21T10:59:24.641956+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": "CL18596",
+      "catalogRowAtCheck": 43621,
+      "doi": "10.1186/1687-417X-2014-1",
+      "crossrefDoi": "10.1186/1687-417x-2014-1",
+      "title": "Universal distortion function for steganography in an arbitrary domain",
+      "authors": [
+        "Vojtěch Holub",
+        "Jessica Fridrich",
+        "Tomáš Denemark"
+      ],
+      "year": 2014,
+      "publisher": "Springer Science and Business Media LLC",
+      "venue": "EURASIP Journal on Information Security",
+      "crossrefPages": null,
+      "articleNumber": "1",
+      "officialSource": "https://link.springer.com/article/10.1186/1687-417X-2014-1",
+      "crossrefSource": "https://api.crossref.org/works/10.1186/1687-417X-2014-1",
+      "editionNote": "Published journal edition and DOI metadata checked; this does not reassess the lab’s statistical findings or provide new steganalysis."
+    },
+    {
+      "catalogId": "CL19736",
+      "catalogRowAtCheck": 44522,
+      "doi": "10.1109/TIFS.2011.2134094",
+      "crossrefDoi": "10.1109/tifs.2011.2134094",
+      "title": "Minimizing Additive Distortion in Steganography Using Syndrome-Trellis Codes",
+      "authors": [
+        "T. Filler",
+        "J. Judas",
+        "J. Fridrich"
+      ],
+      "year": 2011,
+      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "crossrefPages": "920-935",
+      "articleNumber": null,
+      "officialSource": "https://doi.org/10.1109/TIFS.2011.2134094",
+      "crossrefSource": "https://api.crossref.org/works/10.1109/TIFS.2011.2134094",
+      "editionNote": "Published journal edition and DOI metadata checked; this does not reassess the lab’s statistical findings or provide new steganalysis.",
+      "publisherLandingStatus": "Publisher landing unavailable through browsing tool; publisher-deposited Crossref metadata verified."
+    }
+  ]
+}

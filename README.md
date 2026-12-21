@@ -139,3 +139,14 @@ npm run build    # typecheck + production build
 *Part of the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **UNIWARD distortion function.** Vojtěch Holub, Jessica Fridrich, Tomáš Denemark. Universal distortion function for steganography in an arbitrary domain. EURASIP Journal on Information Security, 2014, article 1. [doi:10.1186/1687-417X-2014-1](https://doi.org/10.1186/1687-417X-2014-1). The 2014 journal article defining the cost function named by this lab; it is distinct from the earlier conference version.
+- **Syndrome-trellis embedding.** T. Filler, J. Judas, J. Fridrich. Minimizing Additive Distortion in Steganography Using Syndrome-Trellis Codes. IEEE Transactions on Information Forensics and Security, 2011, pp. 920-935. [doi:10.1109/TIFS.2011.2134094](https://doi.org/10.1109/TIFS.2011.2134094). Reference for the syndrome-trellis embedding construction named in the documented pipeline.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
