@@ -42,6 +42,95 @@
       "crossrefSource": "https://api.crossref.org/works/10.1109/TIFS.2011.2134094",
       "editionNote": "Published journal edition and DOI metadata checked; this does not reassess the lab’s statistical findings or provide new steganalysis.",
       "publisherLandingStatus": "Publisher landing unavailable through browsing tool; publisher-deposited Crossref metadata verified."
+    },
+    {
+      "catalogId": "CL18616",
+      "doi": "10.1007/3-540-45496-9_21",
+      "title": "F5—A Steganographic Algorithm: High Capacity Despite Better Steganalysis",
+      "authors": [
+        "Andreas Westfeld"
+      ],
+      "year": 2001,
+      "publisher": "Springer Science+Business Media",
+      "venue": "Information Hiding (Lecture Notes in Computer Science)",
+      "pages": "289-302",
+      "citation": "Andreas Westfeld. F5—A Steganographic Algorithm: High Capacity Despite Better Steganalysis. Information Hiding (IH 2001), Lecture Notes in Computer Science, 2001, pp. 289-302.",
+      "officialSource": "https://doi.org/10.1007/3-540-45496-9_21",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-45496-9_21",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL27600",
+      "doi": "10.1109/TIFS.2012.2190402",
+      "title": "Rich Models for Steganalysis of Digital Images",
+      "authors": [
+        "Jessica Fridrich",
+        "Jan Kodovský"
+      ],
+      "year": 2012,
+      "publisher": "Institute of Electrical and Electronics Engineers",
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "volume": "7",
+      "issue": "3",
+      "pages": "868-882",
+      "citation": "Jessica Fridrich, Jan Kodovský. Rich Models for Steganalysis of Digital Images. IEEE Transactions on Information Forensics and Security, 2012, vol. 7, no. 3, pp. 868-882.",
+      "officialSource": "https://doi.org/10.1109/TIFS.2012.2190402",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/TIFS.2012.2190402",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "CL25901",
+      "doi": "10.1109/TIFS.2016.2555281",
+      "title": "Steganalysis Features for Content-Adaptive JPEG Steganography",
+      "authors": [
+        "Tomáš Denemark",
+        "Mehdi Boroumand",
+        "Jessica Fridrich"
+      ],
+      "year": 2016,
+      "publisher": "Institute of Electrical and Electronics Engineers",
+      "venue": "IEEE Transactions on Information Forensics and Security",
+      "volume": "11",
+      "issue": "8",
+      "pages": "1736-1746",
+      "citation": "Tomáš Denemark, Mehdi Boroumand, Jessica Fridrich. Steganalysis Features for Content-Adaptive JPEG Steganography. IEEE Transactions on Information Forensics and Security, 2016, vol. 11, no. 8, pp. 1736-1746.",
+      "officialSource": "https://doi.org/10.1109/TIFS.2016.2555281",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/TIFS.2016.2555281",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "ARX-2306.01317v2",
+      "doi": "10.1145/3577163.3595093",
+      "title": "Compatibility and Timing Attacks for JPEG Steganalysis",
+      "authors": [
+        "Etienne Levecque",
+        "Patrick Bas",
+        "Jan Butora"
+      ],
+      "year": 2023,
+      "publisher": "Association for Computing Machinery",
+      "venue": "ACM Workshop on Information Hiding and Multimedia Security (IH&MMSec)",
+      "pages": "29-35",
+      "citation": "Etienne Levecque, Patrick Bas, Jan Butora. Compatibility and Timing Attacks for JPEG Steganalysis. ACM Workshop on Information Hiding and Multimedia Security (IH&MMSec), 2023, pp. 29-35.",
+      "officialSource": "https://doi.org/10.1145/3577163.3595093",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/3577163.3595093",
+      "checkedUtc": "2026-12-23"
+    },
+    {
+      "catalogId": "ARX-2305.19776v2",
+      "doi": "10.48550/arxiv.2305.19776",
+      "title": "Off-By-One Implementation Error in J-UNIWARD",
+      "authors": [
+        "Benedikt Lorch"
+      ],
+      "year": 2023,
+      "publisher": "arXiv",
+      "venue": "arXiv preprint",
+      "editionNote": "Preprint only: OpenAlex lists no published version of this report.",
+      "citation": "Benedikt Lorch. Off-By-One Implementation Error in J-UNIWARD. arXiv preprint 2305.19776, 2023.",
+      "officialSource": "https://doi.org/10.48550/arxiv.2305.19776",
+      "metadataSource": "https://api.openalex.org/works/doi:10.48550/arxiv.2305.19776",
+      "checkedUtc": "2026-12-23"
     }
   ]
 }

@@ -533,14 +533,34 @@
 
 <section id="further-reading" aria-labelledby="further-reading-title">
     <h2 id="further-reading-title">Further reading</h2>
-    <p>Published references for the distortion function and embedding construction implemented by the lab.</p>
+    <p>The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.</p>
     <ul role="list">
-      <li role="listitem"><strong>UNIWARD distortion function.</strong> Vojtěch Holub, Jessica Fridrich, Tomáš Denemark. Universal distortion function for steganography in an arbitrary domain. EURASIP Journal on Information Security, 2014, article 1. <a href="https://doi.org/10.1186/1687-417X-2014-1" target="_blank" rel="noopener noreferrer">doi:10.1186/1687-417X-2014-1</a>. The 2014 journal article defining the cost function named by this lab; it is distinct from the earlier conference version.</li>
-      <li role="listitem"><strong>Syndrome-trellis embedding.</strong> T. Filler, J. Judas, J. Fridrich. Minimizing Additive Distortion in Steganography Using Syndrome-Trellis Codes. IEEE Transactions on Information Forensics and Security, 2011, pp. 920-935. <a href="https://doi.org/10.1109/TIFS.2011.2134094" target="_blank" rel="noopener noreferrer">doi:10.1109/TIFS.2011.2134094</a>. Reference for the syndrome-trellis embedding construction named in the documented pipeline.</li>
+      <li><strong>UNIWARD distortion function.</strong> Vojtěch Holub, Jessica Fridrich, Tomáš Denemark. Universal distortion function for steganography in an arbitrary domain. EURASIP Journal on Information Security, 2014, article 1. <a href="https://doi.org/10.1186/1687-417X-2014-1" target="_blank" rel="noopener noreferrer">doi:10.1186/1687-417X-2014-1</a>. The 2014 journal article defining the cost function named by this lab; it is distinct from the earlier conference version.</li>
+      <li><strong>Syndrome-trellis embedding.</strong> T. Filler, J. Judas, J. Fridrich. Minimizing Additive Distortion in Steganography Using Syndrome-Trellis Codes. IEEE Transactions on Information Forensics and Security, 2011, pp. 920-935. <a href="https://doi.org/10.1109/TIFS.2011.2134094" target="_blank" rel="noopener noreferrer">doi:10.1109/TIFS.2011.2134094</a>. Reference for the syndrome-trellis embedding construction named in the documented pipeline.</li>
+      <li><strong>Original F5 algorithm.</strong> Andreas Westfeld. F5—A Steganographic Algorithm: High Capacity Despite Better Steganalysis. Information Hiding (IH 2001), Lecture Notes in Computer Science, 2001, pp. 289-302. <a href="https://doi.org/10.1007/3-540-45496-9_21" target="_blank" rel="noopener noreferrer">doi:10.1007/3-540-45496-9_21</a>. The original F5 algorithm, the second method in the comparison; this lab runs a simplified sequential version that keeps F5&#39;s shrinkage but leaves out its matrix encoding and permutative straddling, as the F5 explanation in the analysis panel says.</li>
+      <li><strong>Rich-model steganalysis.</strong> Jessica Fridrich, Jan Kodovský. Rich Models for Steganalysis of Digital Images. IEEE Transactions on Information Forensics and Security, 2012, vol. 7, no. 3, pp. 868-882. <a href="https://doi.org/10.1109/TIFS.2012.2190402" target="_blank" rel="noopener noreferrer">doi:10.1109/TIFS.2012.2190402</a>. Builds steganography detectors from many models of image noise residuals combined by ensemble classifiers: the kind of trained detector (SRM) that the Limitations card says this lab&#39;s placement proxy is not.</li>
+      <li><strong>Selection-channel-aware JPEG steganalysis.</strong> Tomáš Denemark, Mehdi Boroumand, Jessica Fridrich. Steganalysis Features for Content-Adaptive JPEG Steganography. IEEE Transactions on Information Forensics and Security, 2016, vol. 11, no. 8, pp. 1736-1746. <a href="https://doi.org/10.1109/TIFS.2016.2555281" target="_blank" rel="noopener noreferrer">doi:10.1109/TIFS.2016.2555281</a>. Detects content-adaptive JPEG steganography, the family J-UNIWARD belongs to, with features that also use the selection channel, the probability of each change that follows from the payload and from costs like those in this lab&#39;s heatmap; the gain is largest at small payloads.</li>
+      <li><strong>Compatibility attack on DCT-domain embedding.</strong> Etienne Levecque, Patrick Bas, Jan Butora. Compatibility and Timing Attacks for JPEG Steganalysis. ACM Workshop on Information Hiding and Multimedia Security (IH&amp;MMSec), 2023, pp. 29-35. <a href="https://doi.org/10.1145/3577163.3595093" target="_blank" rel="noopener noreferrer">doi:10.1145/3577163.3595093</a>. Shows that changing DCT coefficients, as J-UNIWARD and F5 do here, can leave 8×8 blocks that no pixel block compresses to, which proves modification with no false alarms at quality factors close to 100.</li>
+      <li><strong>Implementation error in J-UNIWARD.</strong> Benedikt Lorch. Off-By-One Implementation Error in J-UNIWARD. arXiv preprint 2305.19776, 2023. <a href="https://doi.org/10.48550/arxiv.2305.19776" target="_blank" rel="noopener noreferrer">doi:10.48550/arxiv.2305.19776</a>. Finds that the original J-UNIWARD code reads each 23×23 wavelet window one pixel off, so some blocks are slightly over-priced and others under-priced; this lab&#39;s test suite checks its own cost map against a brute-force computation.</li>
     </ul>
   </section>
 
 <!-- END GENERATED FURTHER READING -->
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+<nav class="related-demos" aria-labelledby="related-demos-title">
+    <h2 id="related-demos-title">Related demos</h2>
+    <ul role="list">
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-stego-suite/">Stego Suite</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-covert-channel-studio/">Covert Channel Studio</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-oram-vault/">ORAM Vault</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-oblivious-shelf/">Oblivious Shelf</a></li>
+      <li><a href="https://systemslibrarian.github.io/crypto-lab-patron-shield/">Patron Shield</a></li>
+    </ul>
+  </nav>
+
+<!-- END GENERATED RELATED DEMOS -->
 
 <footer role="contentinfo">
         <p class="scripture">

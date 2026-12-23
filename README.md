@@ -63,13 +63,6 @@ npm install
 npm run dev
 ```
 
-## Related Demos
-
-- [crypto-lab-stego-suite](https://systemslibrarian.github.io/crypto-lab-stego-suite/) — LSB, DCT, and adaptive embedding with chi-squared steganalysis, the broader steganography toolkit.
-- [crypto-lab-oram-vault](https://systemslibrarian.github.io/crypto-lab-oram-vault/) — Path ORAM hiding *access patterns*, a different flavor of information hiding.
-- [crypto-lab-oblivious-shelf](https://systemslibrarian.github.io/crypto-lab-oblivious-shelf/) — private information retrieval that hides *which* item is read.
-- [crypto-lab-patron-shield](https://systemslibrarian.github.io/crypto-lab-patron-shield/) — information-theoretic PIR over XOR secret sharing, another query-hiding scheme.
-
 ## Quick Start
 
 Click **▶ Quick Demo** on the live site — it loads a sample image, prefills a message, and scrolls you straight to the embed step. Or follow the guided workflow:
@@ -134,19 +127,38 @@ npm run build    # typecheck + production build
 
 `npm test` exercises the real pipeline end-to-end — decode → cost map → embed → JPEG encode → re-decode → extract — plus the forward/inverse DCT and the steganalysis ordering. Run `SLOW=1 npm test` to additionally validate the fast cost map against the reference implementation.
 
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
+- **UNIWARD distortion function.** Vojtěch Holub, Jessica Fridrich, Tomáš Denemark. Universal distortion function for steganography in an arbitrary domain. EURASIP Journal on Information Security, 2014, article 1. [doi:10.1186/1687-417X-2014-1](https://doi.org/10.1186/1687-417X-2014-1). The 2014 journal article defining the cost function named by this lab; it is distinct from the earlier conference version.
+- **Syndrome-trellis embedding.** T. Filler, J. Judas, J. Fridrich. Minimizing Additive Distortion in Steganography Using Syndrome-Trellis Codes. IEEE Transactions on Information Forensics and Security, 2011, pp. 920-935. [doi:10.1109/TIFS.2011.2134094](https://doi.org/10.1109/TIFS.2011.2134094). Reference for the syndrome-trellis embedding construction named in the documented pipeline.
+- **Original F5 algorithm.** Andreas Westfeld. F5—A Steganographic Algorithm: High Capacity Despite Better Steganalysis. Information Hiding (IH 2001), Lecture Notes in Computer Science, 2001, pp. 289-302. [doi:10.1007/3-540-45496-9_21](https://doi.org/10.1007/3-540-45496-9_21). The original F5 algorithm, the second method in the comparison; this lab runs a simplified sequential version that keeps F5's shrinkage but leaves out its matrix encoding and permutative straddling, as the F5 explanation in the analysis panel says.
+- **Rich-model steganalysis.** Jessica Fridrich, Jan Kodovský. Rich Models for Steganalysis of Digital Images. IEEE Transactions on Information Forensics and Security, 2012, vol. 7, no. 3, pp. 868-882. [doi:10.1109/TIFS.2012.2190402](https://doi.org/10.1109/TIFS.2012.2190402). Builds steganography detectors from many models of image noise residuals combined by ensemble classifiers: the kind of trained detector (SRM) that the Limitations card says this lab's placement proxy is not.
+- **Selection-channel-aware JPEG steganalysis.** Tomáš Denemark, Mehdi Boroumand, Jessica Fridrich. Steganalysis Features for Content-Adaptive JPEG Steganography. IEEE Transactions on Information Forensics and Security, 2016, vol. 11, no. 8, pp. 1736-1746. [doi:10.1109/TIFS.2016.2555281](https://doi.org/10.1109/TIFS.2016.2555281). Detects content-adaptive JPEG steganography, the family J-UNIWARD belongs to, with features that also use the selection channel, the probability of each change that follows from the payload and from costs like those in this lab's heatmap; the gain is largest at small payloads.
+- **Compatibility attack on DCT-domain embedding.** Etienne Levecque, Patrick Bas, Jan Butora. Compatibility and Timing Attacks for JPEG Steganalysis. ACM Workshop on Information Hiding and Multimedia Security (IH&MMSec), 2023, pp. 29-35. [doi:10.1145/3577163.3595093](https://doi.org/10.1145/3577163.3595093). Shows that changing DCT coefficients, as J-UNIWARD and F5 do here, can leave 8×8 blocks that no pixel block compresses to, which proves modification with no false alarms at quality factors close to 100.
+- **Implementation error in J-UNIWARD.** Benedikt Lorch. Off-By-One Implementation Error in J-UNIWARD. arXiv preprint 2305.19776, 2023. [doi:10.48550/arxiv.2305.19776](https://doi.org/10.48550/arxiv.2305.19776). Finds that the original J-UNIWARD code reads each 23×23 wavelet window one pixel off, so some blocks are slightly over-priced and others under-priced; this lab's test suite checks its own cost map against a brute-force computation.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `src/reading.json`. Run `npm run reading:write` after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Stego Suite](https://systemslibrarian.github.io/crypto-lab-stego-suite/)
+- [Covert Channel Studio](https://systemslibrarian.github.io/crypto-lab-covert-channel-studio/)
+- [ORAM Vault](https://systemslibrarian.github.io/crypto-lab-oram-vault/)
+- [Oblivious Shelf](https://systemslibrarian.github.io/crypto-lab-oblivious-shelf/)
+- [Patron Shield](https://systemslibrarian.github.io/crypto-lab-patron-shield/)
+
+<!-- END GENERATED RELATED DEMOS -->
+
 ---
 
 *Part of the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
-
-## Further reading
-
-<!-- BEGIN GENERATED FURTHER READING -->
-
-- **UNIWARD distortion function.** Vojtěch Holub, Jessica Fridrich, Tomáš Denemark. Universal distortion function for steganography in an arbitrary domain. EURASIP Journal on Information Security, 2014, article 1. [doi:10.1186/1687-417X-2014-1](https://doi.org/10.1186/1687-417X-2014-1). The 2014 journal article defining the cost function named by this lab; it is distinct from the earlier conference version.
-- **Syndrome-trellis embedding.** T. Filler, J. Judas, J. Fridrich. Minimizing Additive Distortion in Steganography Using Syndrome-Trellis Codes. IEEE Transactions on Information Forensics and Security, 2011, pp. 920-935. [doi:10.1109/TIFS.2011.2134094](https://doi.org/10.1109/TIFS.2011.2134094). Reference for the syndrome-trellis embedding construction named in the documented pipeline.
-
-<!-- END GENERATED FURTHER READING -->
-
-The page and this list share `src/reading.json`. Run `npm run reading:write` after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
