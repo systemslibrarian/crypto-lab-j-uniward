@@ -140,19 +140,6 @@
     <a href="#main-content" class="skip-link">Skip to main content</a>
     <div id="app">
 
-      <!-- ─── Header ──────────────────────────────────────────────── -->
-      <header role="banner">
-        <div class="header-left">
-          <span class="logo">🔬 J-UNIWARD Steganography Lab</span>
-        </div>
-        <nav class="eco-links" aria-label="Related projects">
-          <a href="https://systemslibrarian.github.io/crypto-compare/?cat=steganography" target="_blank" rel="noopener">crypto-compare</a>
-          <a href="https://systemslibrarian.github.io/crypto-lab/" target="_blank" rel="noopener">crypto-lab</a>
-          <a href="https://ciphermuseum.com" target="_blank" rel="noopener">cipher-museum</a>
-        </nav>
-        <button id="theme-toggle" aria-label="Switch to light mode" title="Toggle theme">🌙</button>
-      </header>
-
       <!-- ─── Hero Section ────────────────────────────────────────── -->
       <header class="cl-hero">
         <div class="cl-hero-main">
@@ -212,12 +199,22 @@
         <button id="dismiss-onboarding" class="btn btn-ghost btn-sm">Dismiss</button>
       </section>
 
+      <!-- ─── Exhibit strip ───────────────────────────────────────── -->
+      <nav class="exhibit-strip" aria-label="Exhibits">
+        <ol role="list">
+          <li><a class="exhibit-strip-item" href="#panel-a"><span class="exhibit-strip-num" aria-hidden="true">01</span> Cover Image</a></li>
+          <li><a class="exhibit-strip-item" href="#panel-b"><span class="exhibit-strip-num" aria-hidden="true">02</span> Embed / Extract</a></li>
+          <li><a class="exhibit-strip-item" href="#panel-c"><span class="exhibit-strip-num" aria-hidden="true">03</span> Steganalysis Comparison</a></li>
+          <li><a class="exhibit-strip-item" href="#stc-walkthrough"><span class="exhibit-strip-num" aria-hidden="true">04</span> How STC chooses which coefficients to flip</a></li>
+        </ol>
+      </nav>
+
       <!-- ─── Main three-panel layout ────────────────────────────── -->
       <main id="main-content">
         <div class="panels">
 
           <!-- ── Panel A: Cover Image ───────────────────────────── -->
-          <section class="panel" aria-labelledby="panel-a-heading">
+          <section id="panel-a" class="panel" aria-labelledby="panel-a-heading">
             <div class="panel-header">
               <h2 id="panel-a-heading">Cover Image</h2>
               <button id="load-sample" class="btn btn-secondary btn-sm">
@@ -264,7 +261,7 @@
           </section>
 
           <!-- ── Panel B: Embed / Extract ────────────────────────── -->
-          <section class="panel" aria-labelledby="panel-b-heading">
+          <section id="panel-b" class="panel" aria-labelledby="panel-b-heading">
             <div class="panel-header">
               <h2 id="panel-b-heading">Embed / Extract</h2>
               <button id="reset-btn" class="btn btn-ghost btn-sm" title="Reset session">🔄 Reset</button>
@@ -389,7 +386,7 @@
           </section>
 
           <!-- ── Panel C: Steganalysis ────────────────────────────── -->
-          <section class="panel" aria-labelledby="panel-c-heading">
+          <section id="panel-c" class="panel" aria-labelledby="panel-c-heading">
             <div class="panel-header">
               <h2 id="panel-c-heading">Steganalysis Comparison</h2>
             </div>
@@ -453,7 +450,7 @@
         </div>
 
         <!-- ─── STC / Viterbi stepped walkthrough ───────────────── -->
-        <section class="stc-walkthrough" aria-labelledby="stc-heading">
+        <section id="stc-walkthrough" class="stc-walkthrough" aria-labelledby="stc-heading">
           <h3 id="stc-heading" class="section-label">
             How STC chooses which coefficients to flip
             <span class="text-muted text-xs">(schematic)</span>
@@ -528,7 +525,6 @@
 
       </main>
 
-      <!-- ─── Footer ───────────────────────────────────────────── -->
       <!-- BEGIN GENERATED FURTHER READING -->
 
 <section id="further-reading" aria-labelledby="further-reading-title">
@@ -562,23 +558,16 @@
 
 <!-- END GENERATED RELATED DEMOS -->
 
-<footer role="contentinfo">
-        <p class="scripture">
-          "Whether you eat or drink, or whatever you do, do all to the glory of God." — 1 Corinthians 10:31
-        </p>
-        <p>
+<footer class="scripture-footer">
+        <p class="footer-links">
           J-UNIWARD — Holub &amp; Fridrich, ACM IH&amp;MMSec 2013 —
           <a href="https://github.com/systemslibrarian/crypto-lab-j-uniward" target="_blank" rel="noopener">GitHub</a>
           — Part of the
           <a href="https://systemslibrarian.github.io/crypto-lab/" target="_blank" rel="noopener">crypto-lab suite</a>
+          — <a href="https://systemslibrarian.github.io/crypto-compare/?cat=steganography" target="_blank" rel="noopener">crypto-compare</a>
+          — <a href="https://ciphermuseum.com" target="_blank" rel="noopener">cipher-museum</a>
         </p>
-        <p>
-          Related demos:
-          <a href="https://systemslibrarian.github.io/crypto-lab-stego-suite/" target="_blank" rel="noopener">crypto-lab-stego-suite</a> —
-          <a href="https://systemslibrarian.github.io/crypto-lab-oram-vault/" target="_blank" rel="noopener">crypto-lab-oram-vault</a> —
-          <a href="https://systemslibrarian.github.io/crypto-lab-oblivious-shelf/" target="_blank" rel="noopener">crypto-lab-oblivious-shelf</a> —
-          <a href="https://systemslibrarian.github.io/crypto-lab-patron-shield/" target="_blank" rel="noopener">crypto-lab-patron-shield</a>
-        </p>
+        <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
       </footer>
 
     </div>
