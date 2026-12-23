@@ -45,7 +45,7 @@
     "doi": "10.1145/3577163.3595093",
     "catalogId": "ARX-2306.01317v2",
     "checkedUtc": "2026-12-23",
-    "note": "Shows that changing DCT coefficients, as J-UNIWARD and F5 do here, can leave 8×8 blocks that no pixel block compresses to, which proves modification with no false alarms at quality factors close to 100."
+    "note": "Shows that changing DCT coefficients, as J-UNIWARD and F5 do here, can create blocks that no pixel block compresses to, so finding one proves modification with no false alarm at quality factors close to 100; because proving this exactly is still too costly for 8×8 blocks, the paper uses a timing attack instead."
   },
   {
     "label": "Implementation error in J-UNIWARD",
