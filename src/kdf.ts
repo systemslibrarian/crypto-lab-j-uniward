@@ -8,8 +8,9 @@
  */
 
 /**
- * HKDF-Expand using HMAC-SHA-256 (RFC 5869 §2.3).
- * WebCrypto lacks a direct HKDF-Expand, so we use deriveBits with HKDF.
+ * Full HKDF-SHA-256 (RFC 5869 §§2.2–2.3): Extract with a zero salt, then
+ * Expand with `info`. WebCrypto has no Expand-only operation, so deriveBits
+ * runs both steps; the Extract step over the PBKDF2 output is harmless.
  */
 async function hkdfExpand(
   ikm: Uint8Array,
